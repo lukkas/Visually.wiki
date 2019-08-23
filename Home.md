@@ -1,1 +1,1 @@
-Welcome to the Visually wiki!
+Hi!
